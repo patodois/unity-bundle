@@ -1,4 +1,4 @@
-# unity-bundle
+<h1 align="center"><img src="docs/title.png" alt="unity-bundle" width="370"></h1>
 
 unity-bundle reads **Unity 2018.4.13 and 2019.4.9 to 2019.4.10** asset bundles and serialized files for Rust developers, turning type-tree objects into [serde](https://serde.rs) values within the checked [scope](#scope).
 
